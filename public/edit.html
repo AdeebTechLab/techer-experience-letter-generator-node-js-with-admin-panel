@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience Letter — Edit Screen</title>
+<link rel="stylesheet" href="css/style.css?v=38">
+</head>
+<body>
+<header class="app-header">
+  <div><h1>Experience Letter — Edit Screen</h1><p>Sara data yahan type karein, preview saath saath change hoga</p></div>
+  <div class="toolbar"><a class="btn secondary" href="/">Output Page</a></div>
+</header>
+<main class="edit-wrap">
+  <section class="card">
+    <h2>Letter Data</h2>
+    <p class="note">Change karke Save dabayein, phir Output page se Print/PDF karein.</p>
+    <div class="field"><label>Letter Title</label><input type="text" data-field="letterTitle"></div>
+    <h3>Employee</h3>
+    <div class="grid-2">
+      <div class="field"><label>Employee Name</label><input type="text" data-field="employeeName"></div>
+      <div class="field"><label>Company Name</label><input type="text" data-field="company"></div>
+      <div class="field"><label>Job Designation</label><input type="text" data-field="designation"></div>
+      <div class="field"><label>Joining Date</label><input type="text" data-field="joiningDate"></div>
+      <div class="field"><label>Ending Date</label><input type="text" data-field="endingDate"></div>
+      <div class="field"><label>Work Mode</label>
+        <select data-field="workMode"><option>Remote</option><option>Onsite</option></select>
+      </div>
+      <div class="field"><label>Employment Type</label>
+        <select data-field="employmentType"><option>Full-time</option><option>Part-time</option></select>
+      </div>
+    </div>
+    <div class="field"><label>Responsibilities</label><textarea data-field="responsibilities" rows="4"></textarea></div>
+
+    <h3>Reference Line</h3>
+    <div class="grid-2">
+      <div class="field"><label>NTN</label><input type="text" data-field="ntn"></div>
+      <div class="field"><label>Proprietor</label><input type="text" data-field="proprietor"></div>
+      <div class="field"><label>Letter Date</label><input type="text" data-field="letterDate"></div>
+      <div class="field"><label>Ref. No.</label><input type="text" data-field="refNo"></div>
+    </div>
+
+    <h3>Signature</h3>
+    <div class="grid-2">
+      <div class="field"><label>Signature Text</label><input type="text" data-field="signatureText"></div>
+      <div class="field"><label>Signature Colour</label>
+        <div class="color-row"><input type="color" data-field="signatureColor"><span id="signatureColorHex"></span></div>
+      </div>
+      <div class="field"><label>Signatory Name</label><input type="text" data-field="signatoryName"></div>
+      <div class="field"><label>Signatory Title</label><input type="text" data-field="signatoryTitle"></div>
+      <div class="field"><label>Signatory Company</label><input type="text" data-field="signatoryCompany"></div>
+      <div class="field"><label>Signatory Tagline</label><input type="text" data-field="signatoryTagline"></div>
+    </div>
+
+    <h3>Header Contact (clickable)</h3>
+    <div class="grid-2">
+      <div class="field"><label>Phone / WhatsApp Number</label><input type="text" data-field="phone"></div>
+      <div class="field"><label>Email</label><input type="text" data-field="email"></div>
+      <div class="field"><label>Website</label><input type="text" data-field="website"></div>
+      <div class="field"><label>Address Line</label><input type="text" data-field="address"></div>
+    </div>
+    <div class="field"><label>Google Maps Link</label><input type="text" data-field="mapLink"></div>
+
+    <div class="actions">
+      <button class="btn" id="saveBtn">Save</button>
+      <button class="btn dark" id="resetBtn">Reset to Sample</button>
+      <a class="btn secondary" href="/" style="border:1.5px solid #bcccdc">Output Page</a>
+    </div>
+    <div class="message" id="msg"></div>
+  </section>
+  <section class="preview-sticky">
+    <div class="letter-shell" id="mount"></div>
+  </section>
+</main>
+<script src="js/letter.js?v=38"></script>
+<script src="js/edit.js?v=38"></script>
+</body>
+</html>
